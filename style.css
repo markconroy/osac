@@ -187,20 +187,14 @@ a {
 
 .affiliations,
 .committee {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: var(--spacing);
   width: 100%;
   padding-left: 0;
   text-align: center;
   list-style: none;
 }
-
-.committee__member,
-  .affiliation {
-    flex-basis: calc(50% - var(--spacing));
-  }
 
 .committee__member-position {
   padding: var(--spacing);
@@ -403,10 +397,5 @@ a {
   }
   .slice--image:nth-child(odd) .slice__image img {
     transform: rotate(1deg);
-  }
-
-  .committee__member,
-  .affiliation {
-    flex-basis: calc(25% - var(--spacing));
   }
 }
